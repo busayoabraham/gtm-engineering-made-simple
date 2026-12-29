@@ -13,7 +13,7 @@ Learning GTM engineering often means piecing together business concepts, sales o
 - `templates/` — reusable worksheets and checklists.
 - `workflows/` — example GTM workflows with diagrams, test cases, and human review points.
 
-The full editable handbook currently lives in Canva. This repository is the public home for the companion materials and the next iterations of the project.
+The visual 10-chapter handbook is available in [Canva](https://www.canva.com/d/gGJSLIrEcOt8UoQ). This repository is the public home for companion materials and future open-text revisions.
 
 ## Learning path
 
